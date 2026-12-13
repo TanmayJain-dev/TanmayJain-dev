@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="192.48361835449379" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="192.48361835449379" y="0" width="170.05463502664279" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="362.5382533811366" y="0" width="65.11469869357154" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="427.65295207470814" y="0" width="20.971130719131544" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="448.62408279383965" y="0" width="10.652419052446433" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="459.27650184628607" y="0" width="0.7234981537139058" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="163.32713406617924" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="163.32713406617924" y="0" width="144.74679667643144" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="308.0739307426107" y="0" width="87.09851224228002" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="395.1724429848907" y="0" width="55.186205424369824" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="450.3586484092605" y="0" width="9.028170257859413" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="459.38681866711994" y="0" width="0.613181332880063" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,18 +38,18 @@
                                 Python
                             </div>
                             <small>
-                                <div>41.84%</div>
+                                <div>35.51%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#DA5B0B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Jupyter Notebook
+                                JavaScript
                             </div>
                             <small>
-                                <div>14.16%</div>
+                                <div>18.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -60,7 +60,7 @@
                                 C++
                             </div>
                             <small>
-                                <div>2.32%</div>
+                                <div>1.96%</div>
                             </small>
                         </div>
                     </section>
@@ -73,18 +73,18 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>36.97%</div>
+                                <div>31.47%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#DA5B0B" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                Jupyter Notebook
                             </div>
                             <small>
-                                <div>4.56%</div>
+                                <div>12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -95,7 +95,7 @@
                                 Shell
                             </div>
                             <small>
-                                <div>0.16%</div>
+                                <div>0.13%</div>
                             </small>
                         </div>
                     </section>
