@@ -1,26 +1,65 @@
-# Tanmay Jain
+<a href="https://tanmayjain-dev.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png">
+    <img alt="Tanmay Jain — CS undergrad at MAIT building AI tooling, retrieval systems, and full-stack apps" src="./assets/hero-dark.png" width="100%">
+  </picture>
+</a>
 
-CS undergrad at MAIT, New Delhi. I build web apps, retrieval systems, and AI tooling in Python and TypeScript, mostly tools I needed myself.
+<p>
+  <a href="https://tanmayjain-dev.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.png"><img alt="Portfolio" src="./assets/btn-portfolio-dark.png" height="39"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/tanmay-jain-dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.png"><img alt="LinkedIn" src="./assets/btn-linkedin-dark.png" height="39"></picture></a>&nbsp;
+  <a href="mailto:jainptanmay@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.png"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.png"><img alt="Email" src="./assets/btn-email-dark.png" height="39"></picture></a>
+</p>
 
-## Selected Work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-r1-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-r1-light.png">
+  <img alt="Selected Work: Aegis Command and CalcMethods" src="./assets/work-r1-dark.png" width="100%">
+</picture>
 
-- **[Aegis Command](https://github.com/TanmayJain-dev/Aegis-Command)** ([live](https://aegis-command-ui.vercel.app)): Multi-feed detection replay and incident memory using YOLOv8, FAISS, FastAPI, and Next.js. Team Rank #14 / 6,000+ participants (HackerRank Infinity Hacks 2026) and Top 5 / 180+ teams (Dev2Hack 2026, Microsoft Gurgaon).
-- **[CalcMethods](https://github.com/TanmayJain-dev/calc-methods-visual)** ([live](https://calcmethods.vercel.app)): Visualizations and IPU past-year questions for Computational Methods (ES-201). 1,037 unique visitors and 2,676 pageviews during exam week.
-- **[KoshPramaan](https://github.com/TanmayJain-dev/KoshPramaan)** ([live](https://koshpramaan.vercel.app)): AICTE security deposit and FDR (fixed-deposit) verification portal. Smart India Hackathon (SIH) 2026 College Nominee (awaiting national results).
-- **[BrineLock](https://brinelock.vercel.app)** *(private repo)*: Security and rollback proxy for coding agents with capability checks and virtual dry-runs.
-- **[ArXiv Paper Intelligence System](https://github.com/TanmayJain-dev/ArXiv-Paper-Intelligence-System)** ([live](https://arxiv-intel.vercel.app)): Semantic search and summarization across 15,000 ML papers. Caching the FAISS index cut boot time from ~30 minutes to under 3 seconds.
-- **[CampusIQ](https://campusiq-ggsipu.vercel.app)** *(private repo)*: Student academic portal with result sync and analytics for GGSIPU.
+<p align="center">
+  <sub><b>Aegis Command</b> — <a href="https://aegis-command-ui.vercel.app">Live</a> · <a href="https://github.com/TanmayJain-dev/Aegis-Command">GitHub</a> &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <b>CalcMethods</b> — <a href="https://calcmethods.vercel.app">Live</a> · <a href="https://github.com/TanmayJain-dev/calc-methods-visual">GitHub</a></sub>
+</p>
 
-## Currently Building
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-r2-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-r2-light.png">
+  <img alt="Selected Work: KoshPramaan and BrineLock" src="./assets/work-r2-dark.png" width="100%">
+</picture>
 
-- **[triage-crm](https://github.com/TanmayJain-dev/triage-crm)**: Offline-first personal CRM built for a 3.8 GB RAM Linux laptop and Android Chrome (React, Dexie, Hono, Cloudflare Workers, Neon Postgres).
+<p align="center">
+  <sub><b>KoshPramaan</b> — <a href="https://koshpramaan.vercel.app">Live</a> · <a href="https://github.com/TanmayJain-dev/KoshPramaan">GitHub</a> &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <b>BrineLock</b> — <a href="https://brinelock.vercel.app">Live</a></sub>
+</p>
 
-## Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-r3-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-r3-light.png">
+  <img alt="Selected Work: ArXiv Intel and CampusIQ" src="./assets/work-r3-dark.png" width="100%">
+</picture>
 
-Python, TypeScript, C++, SQL · Next.js, React, FastAPI, Hono, PostgreSQL, Prisma, FAISS, Docker
+<p align="center">
+  <sub><b>ArXiv Intel</b> — <a href="https://arxiv-intel.vercel.app">Live</a> · <a href="https://github.com/TanmayJain-dev/ArXiv-Paper-Intelligence-System">GitHub</a> &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp; <b>CampusIQ</b> — <a href="https://campusiq-ggsipu.vercel.app">Live</a></sub>
+</p>
 
-## Links
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arch-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/arch-light.png">
+  <img alt="System Architecture: Aegis Command, BrineLock, and ArXiv Intel" src="./assets/arch-dark.png" width="100%">
+</picture>
 
-Open to SWE internships, AI tooling, and hackathon teams.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/exp-honors-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/exp-honors-light.png">
+  <img alt="Experience and Honors: Coding Blocks School of Technology, 1M1B and IBM SkillsBuild, Dev2Hack, Infinity Hacks, SIH, MAITRON" src="./assets/exp-honors-dark.png" width="100%">
+</picture>
 
-[Portfolio](https://tanmayjain-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tanmay-jain-dev/) · [Email](mailto:jainptanmay@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/toolbox-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/toolbox-light.png">
+  <img alt="Toolbox and Credentials: Python, C++, TypeScript, FastAPI, FAISS, Next.js, Docker, Harvard CS50x, IIT Bombay, Google Cloud" src="./assets/toolbox-dark.png" width="100%">
+</picture>
+
+<p align="center">
+  <sub><b>Also shipped:</b> <a href="https://vendorshield-ai.vercel.app">VendorShield</a> · <a href="https://satquery-engine.vercel.app">SatQuery AI</a> · <a href="https://agora-dialectic.vercel.app">Agora</a> · <a href="https://ecosort-engine.vercel.app">EcoSort AI</a> · <a href="https://studyforge-ai-ui.vercel.app">StudyForge AI</a> · <a href="https://drainnet.vercel.app">DrainNet</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://certificates.cs50.io/c2b398be-2304-49f3-916f-ad1c96716c93">CS50x Certificate</a></sub>
+</p>
